@@ -1,4 +1,4 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 #C this is a quick and dirty generic forecast file: note at all related to any particular model
 #C fleet-specific entries will need modification
 # for all year entries except rebuilder; enter either: actual year, -999 for styr, 0 for endyr, neg number for rel. endyr
@@ -21,7 +21,7 @@
 #_Fcast_years for averaging:  beg_selex, end_selex, beg_relF, end_relF, beg_mean recruits, end_recruits  (enter actual year, or values of 0 or -integer to be rel. endyr)
  1995 2001 -10 0 -999 0
 #  1995 2001 1997 2007 1945 2007
-0 # Forecast selectivity (0=fcast selex is mean from year range; 1=fcast selectivity from time-vary parms). NOTE: logic reverses in new format
+0 # Legacy forecast selectivity flag: 0=mean from year range; 1=time-varying parameters. Report.sso uses normalized factor method: 0=time-varying; 1=mean
 # A revised protocol for the Fcast_yr specification is available and recommended. Template is below.
 #
 # -12345  # code to invoke new format for expanded fcast year controls

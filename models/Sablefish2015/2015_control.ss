@@ -1,4 +1,4 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 #_Stock_Synthesis_is_a_work_of_the_U.S._Government_and_is_not_subject_to_copyright_protection_in_the_United_States.
 #_Foreign_copyrights_may_apply._See_copyright.txt_for_more_information.
 #_User_support_available_at:_https://groups.google.com/g/ss3-forum_and_NMFS.Stock.Synthesis@noaa.gov
@@ -94,7 +94,7 @@
  -3 3 1 1 99 6 -50 0 0 0 0 0 0 0 # Eggs/kg_inter_Fem_GP_1
  -3 3 0 0 99 6 -50 0 0 0 0 0 0 0 # Eggs/kg_slope_wt_Fem_GP_1
 # Sex: 2  BioPattern: 1  NatMort
- 0.01 0.11 0.0785639 -2.0565 0.3375 3 3 0 0 0 0 0 0 0 # NatM_uniform_Mal_GP_1
+ 0.01 0.11 0.078564 -2.0565 0.3375 3 3 0 0 0 0 0 0 0 # NatM_uniform_Mal_GP_1
 # Sex: 2  BioPattern: 1  Growth
  -3 3 0 0 99 0 -50 0 0 0 0 0 0 0 # L_at_Amin_Mal_GP_1
  50 60 55.933 0 99 0 2 0 0 0 0 0 0 0 # L_at_Amax_Mal_GP_1
@@ -159,7 +159,7 @@
 #
 # all recruitment deviations
 #  1970R 1971R 1972R 1973R 1974R 1975R 1976R 1977R 1978R 1979R 1980R 1981R 1982R 1983R 1984R 1985R 1986R 1987R 1988R 1989R 1990R 1991R 1992R 1993R 1994R 1995R 1996R 1997R 1998R 1999R 2000R 2001R 2002R 2003R 2004R 2005R 2006R 2007R 2008R 2009R 2010R 2011R 2012R 2013R 2014R 2015F 2016F 2017F 2018F 2019F 2020F 2021F 2022F 2023F 2024F 2025F 2026F
-#  1.00123 0.231155 0.103206 0.0136309 -0.111942 0.340964 0.946665 -0.176026 -1.08107 0.913655 -0.274343 0.492906 0.870479 -0.447981 0.762141 1.2237 0.916241 0.383185 0.34137 0.580727 0.813144 -0.0123484 -0.195626 -0.602906 0.0104182 0.5678 -1.79646 -1.43469 -0.498239 1.05577 1.01561 0.175295 -0.0861872 -0.52625 -0.273815 -0.855089 -1.1142 -1.23834 1.12847 -1.12242 0.113585 -1.03454 -1.01975 0.820923 -0.920033 0 0 0 0 0 0 0 0 0 0 0 0
+#  1.00124 0.231134 0.103194 0.0136286 -0.111921 0.340964 0.946659 -0.176022 -1.08107 0.913655 -0.274341 0.492905 0.87048 -0.44798 0.762143 1.2237 0.916241 0.383185 0.341371 0.580726 0.813143 -0.0123488 -0.195627 -0.602906 0.0104177 0.567798 -1.79646 -1.43469 -0.49824 1.05577 1.01561 0.175294 -0.0861872 -0.526249 -0.273814 -0.855088 -1.1142 -1.23834 1.12847 -1.12242 0.113587 -1.03454 -1.01975 0.820923 -0.920035 0 0 0 0 0 0 0 0 0 0 0 0
 #
 #Fishing Mortality info 
 0.02 # F ballpark value in units of annual_F
@@ -175,9 +175,9 @@
 # F rates by fleet x season
 #_year:  1970 1971 1972 1973 1974 1975 1976 1977 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
 # seas:  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
-# HKL 0.00340267 0.0024979 0.00554457 0.0017748 0.00344948 0.00272214 0.00206274 0.00285108 0.00374705 0.00954313 0.00345041 0.00435749 0.00415712 0.00304828 0.00302654 0.00865078 0.0110195 0.0127493 0.0102718 0.00824397 0.00731754 0.0111751 0.0102661 0.00809234 0.00851549 0.0111382 0.0130697 0.0109303 0.0058401 0.00957714 0.00988866 0.00872144 0.00631553 0.00665121 0.00673606 0.00705887 0.00659862 0.00562466 0.00694934 0.0104814 0.0108228 0.010303 0.00834855 0.00637468 0.00661623 0.0109941 0.0120835 0.0165204 0.0165111 0.0165574 0.0166068 0.0166487 0.0166734 0.0166734 0.0166734 0.0166734 0.0166698
-# POT 0.00187053 0.00314737 0.00481574 0.00796459 0.053403 0.134938 0.282275 0.0604538 0.102365 0.207118 0.0542638 0.0704161 0.143745 0.147325 0.115148 0.10416 0.0815867 0.0606047 0.0675347 0.066956 0.0520348 0.0325597 0.0254049 0.0277314 0.0452007 0.0349734 0.0255191 0.0158665 0.0131408 0.0225659 0.0266114 0.0227285 0.0174891 0.0173156 0.0158953 0.0178184 0.0187149 0.0129354 0.0133262 0.0171349 0.0185448 0.0315818 0.0274285 0.0197849 0.02437 0.0305726 0.0346327 0.0554178 0.0553866 0.0555418 0.0557075 0.0558483 0.055931 0.055931 0.055931 0.055931 0.0559191
-# TWL 0.0607362 0.0540896 0.074938 0.0910547 0.077621 0.089729 0.08408 0.0837374 0.11485 0.169801 0.12484 0.15425 0.517382 0.393979 0.465738 0.432054 0.418159 0.41314 0.342304 0.366458 0.341526 0.3346 0.363916 0.334942 0.273416 0.294549 0.337838 0.306159 0.185554 0.301127 0.273733 0.247133 0.131312 0.211163 0.241048 0.244166 0.250581 0.238813 0.288921 0.338263 0.28654 0.147463 0.141619 0.139846 0.127737 0.103255 0.107791 0.316793 0.316614 0.317502 0.318449 0.319254 0.319726 0.319726 0.319726 0.319726 0.319659
+# HKL 0.0034027 0.00249793 0.00554462 0.00177481 0.00344951 0.00272217 0.00206276 0.00285112 0.0037471 0.00954324 0.00345044 0.00435754 0.00415717 0.00304832 0.00302658 0.00865088 0.0110197 0.0127495 0.0102719 0.00824407 0.00731763 0.0111752 0.0102662 0.00809245 0.0085156 0.0111383 0.0130699 0.0109305 0.00584018 0.00957727 0.0098888 0.00872156 0.00631562 0.00665131 0.00673615 0.00705897 0.00659871 0.00562474 0.00694944 0.0104815 0.010823 0.0103031 0.00834867 0.00637478 0.00661633 0.0109943 0.0120837 0.0165204 0.0165111 0.0165574 0.0166068 0.0166487 0.0166734 0.0166734 0.0166734 0.0166734 0.0166699
+# POT 0.00187053 0.00314737 0.00481574 0.00796458 0.0534028 0.134938 0.282275 0.0604538 0.102365 0.207118 0.0542637 0.0704161 0.143745 0.147325 0.115148 0.10416 0.0815866 0.0606046 0.0675346 0.0669559 0.0520348 0.0325597 0.0254049 0.0277314 0.0452007 0.0349734 0.0255191 0.0158666 0.0131408 0.0225659 0.0266114 0.0227285 0.0174892 0.0173157 0.0158954 0.0178185 0.018715 0.0129355 0.0133263 0.0171351 0.0185449 0.031582 0.0274288 0.019785 0.0243702 0.0305729 0.034633 0.0554174 0.0553862 0.0555415 0.0557071 0.0558479 0.0559307 0.0559307 0.0559307 0.0559307 0.0559188
+# TWL 0.0607362 0.0540897 0.0749381 0.0910549 0.0776212 0.0897292 0.0840803 0.0837375 0.114851 0.169801 0.12484 0.15425 0.517383 0.39398 0.465739 0.432055 0.41816 0.413141 0.342305 0.366459 0.341527 0.334601 0.363917 0.334943 0.273417 0.29455 0.33784 0.30616 0.185555 0.301128 0.273734 0.247134 0.131313 0.211166 0.24105 0.244168 0.250584 0.238815 0.288924 0.338267 0.286544 0.147465 0.141621 0.139848 0.127738 0.103257 0.107792 0.316792 0.316614 0.317501 0.318448 0.319253 0.319726 0.319726 0.319726 0.319726 0.319658
 #
 #_Q_setup for fleets with cpue or survey or deviation data
 #_1:  fleet number
@@ -198,14 +198,14 @@
 #
 #_Q_parameters
 #_          LO            HI          INIT         PRIOR         PR_SD       PR_type      PHASE    env-var    use_dev   dev_mnyr   dev_mxyr     dev_PH      Block    Blk_Fxn  #  parm_name
-           -15            15      0.116951             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_ENV(4)
-            -3           0.5      -2.25921             0            99             0          1          0          1       1980       2004         -5          0          0  #  LnQ_base_AKSHLF(5)
-           0.1           1.3       0.45161             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_AKSHLF(5)
-           -15            15      -1.87897             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_AKSLP(6)
-         0.001           0.7     0.0573205             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_AKSLP(6)
-           -15            15      -2.60882             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_NWSLP(7)
-         0.001           0.8     0.0990337             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_NWSLP(7)
-           -15            15      -1.75196             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_NWCBO(8)
+           -15            15       0.11695             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_ENV(4)
+            -3           0.5       -2.2592             0            99             0          1          0          1       1980       2004         -5          0          0  #  LnQ_base_AKSHLF(5)
+           0.1           1.3      0.451611             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_AKSHLF(5)
+           -15            15      -1.87896             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_AKSLP(6)
+         0.001           0.7     0.0573207             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_AKSLP(6)
+           -15            15      -2.60881             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_NWSLP(7)
+         0.001           0.8     0.0990336             0            99             0          3          0          0          0          0          0          0          0  #  Q_extraSD_NWSLP(7)
+           -15            15      -1.75195             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_NWCBO(8)
              0           0.4             0             0            99             0         -3          0          0          0          0          0          0          0  #  Q_extraSD_NWCBO(8)
 # timevary Q parameters 
 #_          LO            HI          INIT         PRIOR         PR_SD       PR_type     PHASE  #  parm_name
@@ -281,7 +281,7 @@
           0.01           0.8           0.2           0.1            99             0        -50          0          0          0          0          0          0          0  #  DiscMort_L_level_old_HKL(1)
            -10            10             0             0            99             0        -50          0          0          0          0          0          0          0  #  DiscMort_L_male_offset_HKL(1)
 # 2   POT LenSelex
-            25            60       46.5662            30            99             0          6          0          0          0          0          0          3          2  #  Retain_L_infl_POT(2)
+            25            60       46.5661            30            99             0          6          0          0          0          0          0          3          2  #  Retain_L_infl_POT(2)
              1            20       3.66821             1            99             0          6          0          0          0          0          0          0          0  #  Retain_L_width_POT(2)
            -10            10            10            10            99             0         -6          0          0          0          0          0          1          2  #  Retain_L_asymptote_logit_POT(2)
            -10            10             0             0            99             0        -50          0          0          0          0          0          0          0  #  Retain_L_maleoffset_POT(2)
@@ -291,7 +291,7 @@
            -10            10             0             0            99             0        -50          0          0          0          0          0          0          0  #  DiscMort_L_male_offset_POT(2)
 # 3   TWL LenSelex
             25            60        45.091            32            99             0          6          0          0          0          0          0          3          2  #  Retain_L_infl_TWL(3)
-             1             5       2.08034             1            99             0          6          0          0          0          0          0          0          0  #  Retain_L_width_TWL(3)
+             1             5       2.08033             1            99             0          6          0          0          0          0          0          0          0  #  Retain_L_width_TWL(3)
            -10            10            10            10            99             0        -99          0          0          0          0          0          2          2  #  Retain_L_asymptote_logit_TWL(3)
            -10            10             0             0            99             0        -50          0          0          0          0          0          0          0  #  Retain_L_maleoffset_TWL(3)
              8            70            28            18            99             0        -50          0          0          0          0          0          0          0  #  DiscMort_L_infl_TWL(3)
@@ -305,32 +305,32 @@
 # 8   NWCBO LenSelex
 # 1   HKL AgeSelex
             -2             2             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Code_HKL_1
-            -5             5      0.536002             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradLo_HKL_1
-            -5             2     -0.750493             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradHi_HKL_1
+            -5             5      0.536003             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradLo_HKL_1
+            -5             2     -0.750494             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradHi_HKL_1
              0            35             2             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_1_HKL_1
              0            35             6             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_2_HKL_1
              0            35             9             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_3_HKL_1
              0            35            13             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_4_HKL_1
             -5             3       -1.1164             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_1_HKL_1
             -5             3             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Val_2_HKL_1
-            -5             3     -0.272432             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_3_HKL_1
-            -5             3     -0.753648             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_HKL_1
+            -5             3     -0.272431             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_3_HKL_1
+            -5             3     -0.753647             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_HKL_1
              1            25            10             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_1MaleDogleg_HKL
             -1             1             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_1MaleatZero_HKL
             -3             1      -1.26664             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_1MaleatDogleg_HKL
             -4             1      -1.10104             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_1MaleatMaxage_HKL
 # 2   POT AgeSelex
             -2             2             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Code_POT_2
-            -2             5    0.00398449             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradLo_POT_2
+            -2             5    0.00398626             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradLo_POT_2
             -5             2     -0.399622             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradHi_POT_2
              0            35             2             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_1_POT_2
              0            35             4             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_2_POT_2
              0            35             8             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_3_POT_2
              0            35            12             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_4_POT_2
-            -5             3      -2.22168             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_1_POT_2
-            -5             3     -0.633053             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_2_POT_2
+            -5             3      -2.22169             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_1_POT_2
+            -5             3     -0.633054             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_2_POT_2
             -5             3             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Val_3_POT_2
-            -5             3     0.0786455             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_POT_2
+            -5             3     0.0786468             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_POT_2
              1            25            10             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_2MaleDogleg_POT
             -1             1             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_2MaleatZero_POT
             -3             1      -1.24135             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_2MaleatDogleg_POT
@@ -338,21 +338,21 @@
 # 3   TWL AgeSelex
             -2             2             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Code_TWL_3
             -1             5            -1             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradLo_TWL_3
-            -5             2     -0.233753             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradHi_TWL_3
+            -5             2     -0.233754             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_GradHi_TWL_3
              0            35             1             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_1_TWL_3
              0            35             2             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_2_TWL_3
              0            35             4             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_3_TWL_3
              0            35             8             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_4_TWL_3
              0            35            12             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Knot_5_TWL_3
-            -5             3      0.970946             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_1_TWL_3
-            -5             3      0.761775             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_2_TWL_3
+            -5             3       0.97095             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_1_TWL_3
+            -5             3      0.761776             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_2_TWL_3
             -5             3             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSpline_Val_3_TWL_3
-            -5             3      0.356365             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_TWL_3
-            -5             3     -0.848562             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_5_TWL_3
+            -5             3      0.356369             0            99             0          5          0          0          0          0          0          4          2  #  AgeSpline_Val_4_TWL_3
+            -5             3      -0.84856             0            99             0          5          0          0          0          0          0          0          0  #  AgeSpline_Val_5_TWL_3
              1            25             4             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_3MaleDogleg_TWL
             -1             1             0             0            99             0        -99          0          0          0          0          0          0          0  #  AgeSel_3MaleatZero_TWL
-            -3             1    0.00753686             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_3MaleatDogleg_TWL
-            -1             1     -0.107561             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_3MaleatMaxage_TWL
+            -3             1    0.00753659             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_3MaleatDogleg_TWL
+            -1             1      -0.10756             0            99             0          5          0          0          0          0          0          0          0  #  AgeSel_3MaleatMaxage_TWL
 # 4   ENV AgeSelex
              0             5             0             3            99             0        -99          0          0          0          0          0          0          0  #  minage@sel=1_ENV(4)
              1            60            50             3            99             0        -99          0          0          0          0          0          0          0  #  maxage@sel=1_ENV(4)
@@ -367,23 +367,23 @@
              1            12       2.47666             1            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_peak_AKSLP(6)
             -5             5            -4           0.3            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_top_logit_AKSLP(6)
          0.001            10           0.1             5            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_ascend_se_AKSLP(6)
-         0.001            10      0.959268             4            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_descend_se_AKSLP(6)
+         0.001            10      0.959253             4            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_descend_se_AKSLP(6)
             -5             5      -1.69023            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_start_logit_AKSLP(6)
-            -5             5      -0.90196            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_AKSLP(6)
+            -5             5     -0.901959            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_AKSLP(6)
 # 7   NWSLP AgeSelex
              1            12             3             1            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_peak_NWSLP(7)
             -5             5            -4           0.3            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_top_logit_NWSLP(7)
          0.001            10       1.15962             5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_ascend_se_NWSLP(7)
-         0.001            10       0.93313             4            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_descend_se_NWSLP(7)
+         0.001            10      0.933126             4            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_descend_se_NWSLP(7)
             -5             5      -3.83639            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_start_logit_NWSLP(7)
-            -5             5    -0.0680664            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_NWSLP(7)
+            -5             5    -0.0680643            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_NWSLP(7)
 # 8   NWCBO AgeSelex
            0.1             5           1.5             1            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_peak_NWCBO(8)
             -5             5            -4           0.3            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_top_logit_NWCBO(8)
          0.001             5           0.5             5            99             0         -4          0          0          0          0          0          0          0  #  Age_DblN_ascend_se_NWCBO(8)
          0.001            10       3.05793             4            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_descend_se_NWCBO(8)
-            -5             5     -0.841442            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_start_logit_NWCBO(8)
-            -5             5     -0.733299            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_NWCBO(8)
+            -5             5     -0.841445            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_start_logit_NWCBO(8)
+            -5             5     -0.733296            -5            99             0          4          0          0          0          0          0          0          0  #  Age_DblN_end_logit_NWCBO(8)
 #_No_Dirichlet parameters
 # timevary selex parameters 
 #_          LO            HI          INIT         PRIOR         PR_SD       PR_type    PHASE  #  parm_name
@@ -395,9 +395,9 @@
            0.7             1             1             1            99             0      6  # Retain_L_asymptote_logit_TWL(3)_BLK2repl_1982
             -5             3     -0.738826             0            99             0      5  # AgeSpline_Val_3_HKL_1_BLK4repl_1970
             -5             3      -0.90923             0            99             0      5  # AgeSpline_Val_4_HKL_1_BLK4repl_1970
-            -5             3     -0.508931             0            99             0      5  # AgeSpline_Val_2_POT_2_BLK4repl_1970
+            -5             3     -0.508933             0            99             0      5  # AgeSpline_Val_2_POT_2_BLK4repl_1970
             -5             3     -0.274509             0            99             0      5  # AgeSpline_Val_4_POT_2_BLK4repl_1970
-            -5             3       0.66127             0            99             0      5  # AgeSpline_Val_2_TWL_3_BLK4repl_1970
+            -5             3      0.661269             0            99             0      5  # AgeSpline_Val_2_TWL_3_BLK4repl_1970
             -5             3      -0.27989             0            99             0      5  # AgeSpline_Val_4_TWL_3_BLK4repl_1970
 # info on dev vectors created for selex parms are reported with other devs after tag parameter section 
 #
@@ -529,5 +529,11 @@
  # -1 # list of bin #'s for selex std (-1 in first bin to self-generate)
  # -1 # list of ages for growth std (-1 in first bin to self-generate)
  # -1 # list of ages for NatAge std (-1 in first bin to self-generate)
+#COND1  0 0 0 0 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
+#COND1  0 0 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
+#COND1  0 0 0 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+#COND2  0 0 # Mortality: (1) 0 to skip or growth pattern, (2) N ages for mortality; NOTE: does each sex
+#COND2 0 # Dyn Bzero: 0 to skip, 1 to include, or 2 to add recr
+#COND2 0 # SmryBio: 0 to skip, 1 to include
 999
 
