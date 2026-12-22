@@ -1,4 +1,4 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 #_Stock_Synthesis_is_a_work_of_the_U.S._Government_and_is_not_subject_to_copyright_protection_in_the_United_States.
 #_Foreign_copyrights_may_apply._See_copyright.txt_for_more_information.
 #_User_support_available_at:_https://groups.google.com/g/ss3-forum_and_NMFS.Stock.Synthesis@noaa.gov
@@ -204,7 +204,7 @@
 #
 # all recruitment deviations
 #  1971R 1972R 1973R 1974R 1975R 1976R 1977R 1978R 1979R 1980R 1981R 1982R 1983R 1984R 1985R 1986R 1987R 1988R 1989R 1990R 1991R 1992R 1993R 1994R 1995R 1996R 1997R 1998R 1999R 2000R 2001R
-#  -0.139563 0.17962 0.0168544 -0.368388 0.395808 0.588923 -0.0808441 -0.0437828 0.569606 -0.372111 0.302634 -0.327055 -0.530006 -0.35809 0.639736 0.221559 0.586076 0.0799589 -0.627202 0.733193 -1.02645 -0.431709 -0.692478 0.610949 -0.562979 0.846035 1.37109 -0.822186 0.50485 -0.660498 -0.603552#
+#  -0.139564 0.179619 0.0168572 -0.368394 0.395811 0.588922 -0.0808461 -0.043779 0.569603 -0.372103 0.302631 -0.327052 -0.530008 -0.35809 0.639735 0.22156 0.586075 0.0799603 -0.627207 0.733193 -1.02645 -0.431712 -0.692478 0.610948 -0.562985 0.846035 1.37109 -0.822185 0.504849 -0.660502 -0.603539#
 #Fishing Mortality info 
 0.3 # F ballpark value in units of annual_F
 -2001 # F ballpark year (neg value to disable)
@@ -219,8 +219,8 @@
 # F rates by fleet x season
 #_year:  1971 1971 1972 1972 1973 1973 1974 1974 1975 1975 1976 1976 1977 1977 1978 1978 1979 1979 1980 1980 1981 1981 1982 1982 1983 1983 1984 1984 1985 1985 1986 1986 1987 1987 1988 1988 1989 1989 1990 1990 1991 1991 1992 1992 1993 1993 1994 1994 1995 1995 1996 1996 1997 1997 1998 1998 1999 1999 2000 2000 2001 2001
 # seas:  1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2
-# FISH_A1 0 0 0.00213071 0 0.0107105 0 0.0108104 0 0.0219369 0 0.0337053 0 0.0464692 0 0.0605887 0 0.0764015 0 0.108363 0 0.14704 0 0.161636 0 0.178348 0 0.19796 0 0.221888 0 0.252229 0 0.291616 0 0.303469 0 0.303723 0 0.287253 0 0.254673 0 0.167344 0 0.16048 0 0.154823 0 0.151028 0 0.149254 0 0.109792 0 0.105492 0 0.0994751 0 0.0913811 0 0.082674 0
-# FISH_A2 0 0 0.00215933 0 0.0108547 0 0.0109563 0 0.0222336 0 0.0341628 0 0.0471033 0 0.0614239 0 0.0774744 0 0.10993 0 0.149257 0 0.164197 0 0.181323 0 0.201448 0 0.226033 0 0.25725 0 0.297891 0 0.310652 0 0.311688 0 0.295513 0 0.262482 0 0.172606 0 0.165544 0 0.159724 0 0.155812 0 0.153987 0 0.113257 0 0.108776 0 0.102531 0 0.0941387 0 0.0850964 0
+# FISH_A1 0 0 0.00213071 0 0.0107105 0 0.0108104 0 0.0219369 0 0.0337053 0 0.0464692 0 0.0605887 0 0.0764015 0 0.108363 0 0.14704 0 0.161636 0 0.178348 0 0.19796 0 0.221888 0 0.252229 0 0.291616 0 0.303469 0 0.303723 0 0.287253 0 0.254673 0 0.167344 0 0.16048 0 0.154823 0 0.151028 0 0.149254 0 0.109792 0 0.105492 0 0.0994752 0 0.0913812 0 0.0826741 0
+# FISH_A2 0 0 0.00215933 0 0.0108547 0 0.0109563 0 0.0222336 0 0.0341628 0 0.0471033 0 0.0614239 0 0.0774744 0 0.10993 0 0.149257 0 0.164197 0 0.181323 0 0.201448 0 0.226033 0 0.25725 0 0.297891 0 0.310652 0 0.311688 0 0.295514 0 0.262482 0 0.172607 0 0.165544 0 0.159724 0 0.155812 0 0.153987 0 0.113257 0 0.108776 0 0.102531 0 0.0941388 0 0.0850965 0
 #
 #_Q_setup for fleets with cpue or survey or deviation data
 #_1:  fleet number
@@ -247,7 +247,7 @@
              0           0.5      0.243014          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A1(2)
            -11             5      -9.37037             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_RECRSVY_A1(3)
             -7             5      0.156645             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_SURV_A2(5)
-             0           0.5      0.239044          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A2(5)
+             0           0.5       0.23904          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A2(5)
            -11             5       -9.3607             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_RECRSVY_A2(6)
             -7             5             0             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_Depletion(7)
 #_no timevary Q parameters
@@ -349,7 +349,7 @@
 # deviation vectors for timevary parameters
 #  base   base first block   block  env  env   dev   dev   dev   dev   dev
 #  type  index  parm trend pattern link  var  vectr link _mnyr  mxyr phase  dev_vector
-#      1    42     1     0     0     0     0     1     2  1971  2001     5 -0.120789 -0.016068 -0.0176139 -0.0131699 -0.0282722 -0.0424554 -0.0253013 -0.0294348 -0.0628369 -0.0284191 -0.0627073 -0.0387774 -0.0361825 -0.0444854 -0.130766 -0.100045 -0.168547 -0.117098 -0.0609114 -0.241867 -0.0448201 -0.0820964 -0.0561447 -0.170743 -0.0401537 -0.0946928 -0.0849507 -0.00494724 -0.0070271 -0.000381386      0
+#      1    42     1     0     0     0     0     1     2  1971  2001     5 -0.120783 -0.0160737 -0.0176228 -0.0131785 -0.0282924 -0.0424795 -0.0253113 -0.0294427 -0.0628477 -0.0284229 -0.0627134 -0.0387796 -0.0361837 -0.0444831 -0.13076 -0.100044 -0.168554 -0.117104 -0.0609155 -0.241868 -0.0448192 -0.0821027 -0.0561414 -0.170748 -0.0401536 -0.0947098 -0.0849573 -0.00495018 -0.00703801 -0.000382548      0
      #
 # Input variance adjustments factors: 
  #_1=add_to_survey_CV
@@ -418,9 +418,12 @@
 #  1 1 1 1 #_crashPenLambda
 #  0 0 0 0 # F_ballpark_lambda
 1 # (0/1/2) read specs for more stddev reporting: 0 = skip, 1 = read specs for reporting stdev for selectivity, size, and numbers, 2 = add options for M,Dyn. Bzero, SmryBio
- 1 1 -1 5 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
- 1 5 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
- 1 -1 5 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+  1 1 -1 5 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
+  1 5 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
+  1 -1 5 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+#COND2  0 0 # Mortality: (1) 0 to skip or growth pattern, (2) N ages for mortality; NOTE: does each sex
+#COND2 0 # Dyn Bzero: 0 to skip, 1 to include, or 2 to add recr
+#COND2 0 # SmryBio: 0 to skip, 1 to include
  5 15 25 35 43 # vector with selex std bins (-1 in first bin to self-generate)
  1 2 14 26 40 # vector with growth std ages picks (-1 in first bin to self-generate)
  1 2 14 26 40 # vector with NatAge std ages (-1 in first bin to self-generate)

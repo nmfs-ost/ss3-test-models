@@ -1,4 +1,4 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 #_Stock_Synthesis_is_a_work_of_the_U.S._Government_and_is_not_subject_to_copyright_protection_in_the_United_States.
 #_Foreign_copyrights_may_apply._See_copyright.txt_for_more_information.
 #_User_support_available_at:_https://groups.google.com/g/ss3-forum_and_NMFS.Stock.Synthesis@noaa.gov
@@ -204,7 +204,7 @@
 #
 # all recruitment deviations
 #  1971R 1972R 1973R 1974R 1975R 1976R 1977R 1978R 1979R 1980R 1981R 1982R 1983R 1984R 1985R 1986R 1987R 1988R 1989R 1990R 1991R 1992R 1993R 1994R 1995R 1996R 1997R 1998R 1999R 2000R 2001R
-#  0.0620213 -0.0108088 0.0906632 -0.220256 0.125322 0.687786 -0.0752671 0.0184505 0.325116 0.122926 0.055076 -0.203413 -0.478768 -0.390819 0.507999 0.362469 0.348606 0.0316953 -0.375525 0.545454 -0.51847 -0.686237 -0.411071 0.11767 -0.486096 0.583837 0.85549 -0.486683 -0.301274 -0.131181 -0.0647136#
+#  0.0620213 -0.0108088 0.0906631 -0.220256 0.125322 0.687786 -0.0752671 0.0184504 0.325116 0.122926 0.055076 -0.203413 -0.478768 -0.390819 0.507999 0.362469 0.348606 0.0316952 -0.375525 0.545454 -0.51847 -0.686237 -0.411071 0.11767 -0.486096 0.583837 0.85549 -0.486683 -0.301274 -0.131181 -0.0647135#
 #Fishing Mortality info 
 0.3 # F ballpark value in units of annual_F
 -2001 # F ballpark year (neg value to disable)
@@ -247,7 +247,7 @@
              0           0.5    0.00497335          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A1(2)
            -11             5      -8.65339             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_RECRSVY_A1(3)
             -7             5      0.531671             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_SURV_A2(5)
-             0           0.5        0.0031          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A2(5)
+             0           0.5    0.00310001          0.05             1             0          4          0          0          0          0          0          0          0  #  Q_extraSD_SURV_A2(5)
            -11             5      -8.64901             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_RECRSVY_A2(6)
             -7             5             0             0             1             0         -1          0          0          0          0          0          0          0  #  LnQ_base_Depletion(7)
 #_no timevary Q parameters
@@ -320,7 +320,7 @@
           0.01            60       19.0519            15          0.01             1          3          0          0          0          0          0          0          0  #  Size_95%width_FISH_A2(4)
 # 5   SURV_A2 LenSelex
             19            70       36.2151            30          0.01             1          2          0          0          0          0          0          0          0  #  Size_inflection_SURV_A2(5)
-          0.01            60       4.99593            10          0.01             1          3          0          0          0          0          0          0          0  #  Size_95%width_SURV_A2(5)
+          0.01            60       4.99592            10          0.01             1          3          0          0          0          0          0          0          0  #  Size_95%width_SURV_A2(5)
 # 6   RECRSVY_A2 LenSelex
 # 7   Depletion LenSelex
 # 1   FISH_A1 AgeSelex
@@ -347,7 +347,7 @@
 # deviation vectors for timevary parameters
 #  base   base first block   block  env  env   dev   dev   dev   dev   dev
 #  type  index  parm trend pattern link  var  vectr link _mnyr  mxyr phase  dev_vector
-#      1    42     1     0     0     0     0     1     2  1971  2001     5 0.175724 0.0133269 0.00557177 0.019689 0.0600027 -0.00303153 -0.0043537 0.0360637 0.0628525 -0.0290698 -0.0274458 -0.0138606 -0.011692 0.0189668 0.0278624 0.021602 0.0217729 0.000838473 0.0110057 0.00325851 -0.0466728 -0.0372701 -0.0200079 -0.00159103 0.00169943 0.0335393 0.0217045 -0.00669395 0.00875964 -0.0283138      0
+#      1    42     1     0     0     0     0     1     2  1971  2001     5 0.175724 0.0133266 0.00557218 0.0196885 0.0600025 -0.0030324 -0.0043522 0.0360657 0.0628522 -0.0290701 -0.0274454 -0.0138602 -0.0116919 0.0189659 0.0278626 0.0216021 0.0217724 0.000838549 0.0110058 0.00325796 -0.0466738 -0.0372698 -0.0200072 -0.00159084 0.00169897 0.0335386 0.0217056 -0.00669401 0.00875903 -0.0283137      0
      #
 # Input variance adjustments factors: 
  #_1=add_to_survey_CV
@@ -414,9 +414,12 @@
 #  1 1 1 1 #_crashPenLambda
 #  0 0 0 0 # F_ballpark_lambda
 1 # (0/1/2) read specs for more stddev reporting: 0 = skip, 1 = read specs for reporting stdev for selectivity, size, and numbers, 2 = add options for M,Dyn. Bzero, SmryBio
- 1 1 -1 5 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
- 1 5 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
- 1 -1 5 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+  1 1 -1 5 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
+  1 5 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
+  1 -1 5 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+#COND2  0 0 # Mortality: (1) 0 to skip or growth pattern, (2) N ages for mortality; NOTE: does each sex
+#COND2 0 # Dyn Bzero: 0 to skip, 1 to include, or 2 to add recr
+#COND2 0 # SmryBio: 0 to skip, 1 to include
  5 15 25 35 43 # vector with selex std bins (-1 in first bin to self-generate)
  1 2 14 26 40 # vector with growth std ages picks (-1 in first bin to self-generate)
  1 2 14 26 40 # vector with NatAge std ages (-1 in first bin to self-generate)
